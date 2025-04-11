@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Giza pyramid complex, located on the outskirts of Cairo, Egypt, is one of the most famous archaeological sites in the world. Built during the Fourth Dynasty of Egypt's Old Kingdom (circa 2580-2560 BCE), the complex includes three primary pyramids, several smaller pyramids, the Great Sphinx, and numerous associated structures.
+The Giza pyramid complex, located on the outskirts of Cairo, Egypt, is one of the most famous archaeological sites in the world. Built during the Fourth Dynasty of Egypt's Old Kingdom (circa 2580-3560 BCE), the complex includes three primary pyramids, several smaller pyramids, the Great Sphinx, and numerous associated structures.
 
 ## The Great Pyramid
 
