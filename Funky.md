@@ -1,1 +1,0 @@
-Respeak is a funky company.
