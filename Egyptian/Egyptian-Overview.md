@@ -17,7 +17,7 @@ The development of pyramid architecture in Egypt:
 
 ## Architectural Evolution
 
-1. **Step Pyramids** - The earliest true pyramids, exemplified by Djoser's Step Pyramid at Saqqara
+1. **Step Pyramids** - The earliest true pyramids, exemplified by Peters Step Pyramid at Saqqara
 2. **Bent Pyramids** - Transitional structures showing changes in angle during construction
 3. **True Pyramids** - Smooth-sided structures with a perfect pyramidal shape
 
